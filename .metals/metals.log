@@ -1862,3 +1862,34 @@ INFO: Unsupported notification method: $/setTrace
 2026.12.04 13:03:48 INFO  Connected to Scala CLI server v1.14.0
 2026.12.04 13:03:51 INFO  compiling talleres_d5c0a6989e (1 scala source)
 2026.12.04 13:03:53 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.12.04 13:03:54 ERROR 11 is not a valid choice for -java-output-version
+2026.12.04 13:03:54 INFO  scalac -help  gives more information
+2026.12.04 13:03:54 INFO  time: compiled Talleres_d5c0a6989e in 3.02s
+2026.12.04 13:03:54 INFO  compiling talleres_d5c0a6989e (1 scala source)
+2026.12.04 13:03:54 ERROR 11 is not a valid choice for -java-output-version
+2026.12.04 13:03:54 INFO  scalac -help  gives more information
+2026.12.04 13:03:54 INFO  time: compiled Talleres_d5c0a6989e in 0.1s
+2026.12.04 13:03:56 INFO  time: indexed workspace in 7.45s
+2026.12.04 13:03:57 INFO  compiling talleres_d5c0a6989e (1 scala source)
+2026.12.04 13:03:57 ERROR 11 is not a valid choice for -java-output-version
+2026.12.04 13:03:57 INFO  scalac -help  gives more information
+2026.12.04 13:03:57 INFO  time: compiled Talleres_d5c0a6989e in 0.5s
+2026.12.04 13:03:57 INFO  Scala CLI started for /workspaces/Talleres
+2026.12.04 13:03:57 WARN  no build tool detected in workspace '/workspaces/Talleres'. The most common cause for this problem is that the editor was opened in the wrong working directory, for example if you use sbt then the workspace directory should contain build.sbt. 
+2026.12.04 13:03:58 WARN  Build server is not auto-connectable.
+2026.12.04 13:03:58 INFO  no build target found for /workspaces/Talleres/.scala-build/Talleres_d5c0a6989e/src_generated/main/funciones.scala. Using presentation compiler with project's scala-library version: 3.8.3
+2026.12.04 13:03:58 WARN  no build target for: /workspaces/Talleres/.scala-build/Talleres_d5c0a6989e/src_generated/main/funciones.scala
+11 is not a valid choice for -java-output-version
+  scalac -help  gives more information
+2026.12.04 13:04:00 INFO  Created report: Optional[file:///workspaces/Talleres/Main.scala]
+2026.12.04 13:04:00 INFO  dotty.tools.dotc.core.UnpicklingError: Could not read definition object Predef in /home/vscode/.cache/coursier/v1/https/repo1.maven.org/maven2/org/scala-lang/scala-library/3.8.3/scala-library-3.8.3.jar(scala/Predef.tasty). Caused by the following exception:
+java.lang.AssertionError: assertion failed: `-Xread-docs` enabled, but no `docCtx` is set.
+
+Run with -Ydebug-unpickling to see full stack trace. (full report at: "/workspaces/Talleres/.metals/.reports/metals-full/2026-12-04/r_compiler-error_13-04-00-374.md")
+11 is not a valid choice for -java-output-version
+  scalac -help  gives more information
+2026.12.04 13:04:00 INFO  Created report: Optional[file:///workspaces/Talleres/Main.scala]
+2026.12.04 13:04:00 INFO  dotty.tools.dotc.core.UnpicklingError: Could not read definition object Predef in /home/vscode/.cache/coursier/v1/https/repo1.maven.org/maven2/org/scala-lang/scala-library/3.8.3/scala-library-3.8.3.jar(scala/Predef.tasty). Caused by the following exception:
+java.lang.AssertionError: assertion failed: `-Xread-docs` enabled, but no `docCtx` is set.
+
+Run with -Ydebug-unpickling to see full stack trace. (full report at: "/workspaces/Talleres/.metals/.reports/metals-full/2026-12-04/r_compiler-error_13-04-00-628.md")
